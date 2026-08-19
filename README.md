@@ -1,5 +1,5 @@
 # Marketing Campaigns
-<h1>Overview </h1> 
+<h2>Overview </h2> 
 the focus is on understanding the marketing mix and its impact on 
 customer acquisition. The data provided contains information on various aspects of 
 the four Ps of marketing: product, price, place, and promotion.
@@ -7,7 +7,7 @@ the four Ps of marketing: product, price, place, and promotion.
 exploratory data analysis (EDA) and hypothesis testing  to gain insights into 
 the factors influencing customer acquisition.
 
-<h1>Technologies & Libraries Used</h1>
+<h2>Technologies & Libraries Used</h2>
 <li>NumPy – Numerical computations and array operations</li>
 <li>Pandas – Data manipulation and analysis</li>
 <li>Matplotlib – Data visualization</li>
