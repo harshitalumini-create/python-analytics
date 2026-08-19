@@ -15,3 +15,18 @@ the factors influencing customer acquisition.
 <li>Seaborn – Statistical data visualization</li>
 <li>Datetime – Date and time manipulation</li>
 
+<h2>Objectives</h2>
+<li>Load and understand the dataset.</li>
+<li>Perform data cleaning and preprocessing</li>
+<li>Handle missing and duplicate values.</li>
+<li>Analyze numerical and categorical variables.</li>
+<li>Perform statistical analysis using SciPy.</li>
+<li>Analyze date and time-related information.</li>
+<li>Identify trends and patterns in the data.</li>
+<li>Create meaningful visualizations.</li>
+<li>Generate useful insights from the analysis.</li>
+
+
+
+
+
