@@ -8,7 +8,8 @@ exploratory data analysis (EDA) and hypothesis testing  to gain insights into
 the factors influencing customer acquisition.
 
 <h2>Technologies & Libraries Used</h2>
-<li>NumPy – Numerical computations and array operations</li>
+<li>Python – Programming language</li>
+<li>SciPy – Scientific computing and statistical analysis</li>
 <li>Pandas – Data manipulation and analysis</li>
 <li>Matplotlib – Data visualization</li>
 <li>Seaborn – Statistical data visualization</li>
