@@ -26,6 +26,16 @@ the factors influencing customer acquisition.
 <li>Create meaningful visualizations.</li>
 <li>Generate useful insights from the analysis.</li>
 
+<h2>Data Analysis Process</h2>
+<li> Data Import</li>
+<li> Investigate Variables</li>
+<li>Missing Value Imputation</li>
+<li>Create Variables </li>
+<li>Box Plots and Histograms </li>
+<li>Encoding</li>
+<li> Correlation Analysis</li>
+ <li>Hypothesis Testing</li>
+ <li>Visualization </li>
 
 
 
